@@ -1,5 +1,6 @@
-import { fetchFeedback } from "@unispace-meteor/miragex/dist/dev/resFeedback/fetch";
-import { config } from "./config";
+import { fetchFeedback } from "@mirage-x/mirror";
+
+import { config } from "./config.js";
 
 const feedbackLink = config.feedbackLink;
 
@@ -7,7 +8,7 @@ if (!feedbackLink) {
   throw new Error("FEEDBACK_LINK is not set.");
 }
 
-fetchFeedback({
+await fetchFeedback({
   link: feedbackLink,
-  outputPath: __dirname,
+  outputPath: import.meta.dirname,
 });

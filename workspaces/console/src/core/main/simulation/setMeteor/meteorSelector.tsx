@@ -1,7 +1,7 @@
 import { useCallback } from "react";
-import { useAppContext } from "../../appContext";
-import { Slot } from "../../../unit/package/Primitive/main";
-import { FlexibleCanvas, MeteorInfo } from "../../../unit/package/Meteor/main";
+import { useAppContext } from "../../appContext.js";
+import { Slot } from "../../../unit/package/Primitive/main.js";
+import { FlexibleCanvas, MeteorInfo } from "../../../unit/package/Meteor/main.js";
 type Meteor = {
   name: string;
   description: string;

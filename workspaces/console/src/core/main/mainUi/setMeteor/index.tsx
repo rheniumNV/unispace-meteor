@@ -3,10 +3,10 @@ import {
   HorizontalLayout,
   LayoutElement,
   VerticalLayout,
-} from "../../../unit/package/PrimitiveUix/main";
-import { Sprite } from "../../style";
-import { type SimulationModeSetMeteor, useAppContext } from "../../appContext";
-import { SimpleIconButton } from "../../components/simpleIconButton";
+} from "../../../unit/package/PrimitiveUix/main.js";
+import { Sprite } from "../../style.js";
+import { type SimulationModeSetMeteor, useAppContext } from "../../appContext.js";
+import { SimpleIconButton } from "../../components/simpleIconButton/index.js";
 
 export const MainUiSetMeteor = (props: {
   simulationState: SimulationModeSetMeteor;

@@ -1,7 +1,7 @@
-import { AppContextProvider } from "./appContext";
-import { MainUi } from "./mainUi";
-import { Simulation } from "./simulation";
-import { StyledSpace } from "./style";
+import { AppContextProvider } from "./appContext.js";
+import { MainUi } from "./mainUi/index.js";
+import { Simulation } from "./simulation/index.js";
+import { StyledSpace } from "./style.js";
 
 export const App = () => {
   return (

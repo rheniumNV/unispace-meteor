@@ -1,0 +1,7 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": ["./src/core/unit/**/mirror.ts", "./src/mirror/**/*.ts"]
+}

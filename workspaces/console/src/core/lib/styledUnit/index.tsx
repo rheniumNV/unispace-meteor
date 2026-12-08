@@ -9,7 +9,7 @@ import {
   StyledDVSprite,
   StyledDVUiTextUnlitMaterial,
   StyledDVUiUnlitMaterial,
-} from "../../unit/package/StyledUnit/main";
+} from "../../unit/package/StyledUnit/main.js";
 
 const createId = () => uuidv4().replace(/-/g, "_");
 

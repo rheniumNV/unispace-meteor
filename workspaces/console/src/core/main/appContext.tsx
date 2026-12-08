@@ -2,9 +2,9 @@ import { createContext, Dispatch, useContext, useReducer } from "react";
 import {
   SimulationInput,
   type SimulationResult,
-} from "@unispace-meteor/simulator/dist/main";
-import { SimulationData } from "./localSimulationData";
-import { meteorList } from "./simulation/setMeteor/meteorSelector";
+} from "@unispace-meteor/simulator";
+import { SimulationData } from "./localSimulationData.js";
+import { meteorList } from "./simulation/setMeteor/meteorSelector.js";
 
 export type SimulationModeSetMeteor = {
   id?: string;
@@ -326,9 +326,7 @@ export const AppContextProvider = ({
 }: {
   children: React.ReactNode;
 }) => {
-  const [appState, dispatch] = useReducer<
-    (state: AppState, action: AppAction) => AppState
-  >(appReducer, {
+  const [appState, dispatch] = useReducer<AppState, [AppAction]>(appReducer, {
     mode: "Simulation",
     simulationState: {
       title: "New Simulation",

@@ -1,14 +1,14 @@
-import { FunctionEnv } from "@unispace-meteor/miragex/dist/common/interactionEvent";
+import { FunctionEnv } from "@mirage-x/core";
 import {
   StyledButton,
   StyledImage,
-} from "../../../unit/package/StyledUix/main";
-import { Color, Sprite } from "../../style";
+} from "../../../unit/package/StyledUix/main.js";
+import { Color, Sprite } from "../../style.js";
 import {
   StyledColorVariable,
   StyledSpriteVariable,
-} from "../../../lib/styledUnit";
-import { VerticalLayout } from "../../../unit/package/PrimitiveUix/main";
+} from "../../../lib/styledUnit/index.js";
+import { VerticalLayout } from "../../../unit/package/PrimitiveUix/main.js";
 
 export const SimpleIconButton = (props: {
   enabled?: boolean;

@@ -1,6 +1,6 @@
 import { ComponentProps, useEffect, useRef, useState } from "react";
 
-import { UpdatableTextField } from "../../unit/package/NexusUix/main";
+import { UpdatableTextField } from "../../unit/package/NexusUix/main.js";
 
 export const StyledTextFieldV2 = ({
   setValueRef: setValue,

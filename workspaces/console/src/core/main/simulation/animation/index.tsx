@@ -1,14 +1,14 @@
 import { useEffect, useMemo } from "react";
-import { rotateQuatY } from "@unispace-meteor/common/dist/quaternion";
-import { Earth, Line, MeteorVisual } from "../../../unit/package/Meteor/main";
-import { Slot } from "../../../unit/package/Primitive/main";
-import { SimulationModeAnimation, useAppContext } from "../../appContext";
+import { rotateQuatY } from "@unispace-meteor/common/dist/quaternion/index.js";
+import { Earth, Line, MeteorVisual } from "../../../unit/package/Meteor/main.js";
+import { Slot } from "../../../unit/package/Primitive/main.js";
+import { SimulationModeAnimation, useAppContext } from "../../appContext.js";
 import {
   METEOR_VISUAL_SCALE,
   SIMULATION_DAY_TIME_STEP,
   SIMULATION_SCALE,
-} from "../../constant";
-import { DamageView } from "../../components/damageView";
+} from "../../constant.js";
+import { DamageView } from "../../components/damageView/index.js";
 
 export const Animation = (props: {
   simulationState: SimulationModeAnimation;

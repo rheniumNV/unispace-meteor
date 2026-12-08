@@ -1,17 +1,17 @@
 import { useCallback, useMemo } from "react";
 import { v4 as uuidv4 } from "uuid";
-import { FunctionEnv } from "@unispace-meteor/miragex/dist/common/interactionEvent";
+import { FunctionEnv } from "@mirage-x/core";
 import {
   HorizontalLayout,
   LayoutElement,
   VerticalLayout,
-} from "../../../unit/package/PrimitiveUix/main";
-import { useAppContext } from "../../appContext";
-import { SimpleButton } from "../../components/simpleButton";
-import { useLocalSimulationData } from "../../localSimulationData";
-import { StyledTextFieldV2 } from "../../../lib/styledTextFieldV2";
-import { Sprite } from "../../style";
-import { LoadSimulationData } from "./loadSimulationData";
+} from "../../../unit/package/PrimitiveUix/main.js";
+import { useAppContext } from "../../appContext.js";
+import { SimpleButton } from "../../components/simpleButton/index.js";
+import { useLocalSimulationData } from "../../localSimulationData.js";
+import { StyledTextFieldV2 } from "../../../lib/styledTextFieldV2/index.js";
+import { Sprite } from "../../style.js";
+import { LoadSimulationData } from "./loadSimulationData.js";
 
 export const ManageSimulationData = () => {
   const { appState, dispatch } = useAppContext();

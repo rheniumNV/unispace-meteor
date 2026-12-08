@@ -4,7 +4,7 @@ import {
   getMainProps,
   getMirrorProps,
   getWebProps,
-} from "@unispace-meteor/miragex/dist/unit/common";
+} from "@mirage-x/core";
 
 const detail = {
   code: "PrimitiveUix/LayoutElement",

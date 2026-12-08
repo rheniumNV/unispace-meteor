@@ -1,12 +1,12 @@
 import { useCallback, useEffect, useState } from "react";
 import path from "path";
 import { SimulationInput, SimulationResult } from "@unispace-meteor/simulator";
-import { readFileSync, writeFileSync } from "@unispace-meteor/common/dist/file";
+import { readFileSync, writeFileSync } from "@unispace-meteor/common/dist/file/index.js";
 import {
   ResultWithLoading,
   Success,
-} from "@unispace-meteor/common/dist/type/result";
-import { safeParse } from "@unispace-meteor/common/dist/util";
+} from "@unispace-meteor/common/dist/type/result.js";
+import { safeParse } from "@unispace-meteor/common/dist/util/index.js";
 
 export type SimulationData = {
   id: string;

@@ -1,5 +1,5 @@
 import { ComponentProps, useEffect, useRef, useState } from "react";
-import { MeteorSetter } from "../../unit/package/Meteor/main";
+import { MeteorSetter } from "../../unit/package/Meteor/main.js";
 
 type Vector3 = [number, number, number];
 

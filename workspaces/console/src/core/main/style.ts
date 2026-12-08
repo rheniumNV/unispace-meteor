@@ -5,7 +5,7 @@ import {
   createStyle,
   createUiTextUnlitMaterial,
   createUiUnlitMaterial,
-} from "../lib/styledUnit";
+} from "../lib/styledUnit/index.js";
 
 const standardFonts = [
   "resdb:///fcff04f4bec2b3636f05ed894dc1f9a752c4cb587ee49857ec7a82abaf6ca016.ttf",

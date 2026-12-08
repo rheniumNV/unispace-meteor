@@ -1,16 +1,16 @@
 import { useCallback, useMemo, useRef } from "react";
-import { FunctionEnv } from "@unispace-meteor/miragex/dist/common/interactionEvent";
+import { FunctionEnv } from "@mirage-x/core";
 import {
   HorizontalLayout,
   LayoutElement,
   RectTransform,
   VerticalLayout,
-} from "../../../unit/package/PrimitiveUix/main";
-import { SimulationModeAnimation, useAppContext } from "../../appContext";
-import { StyledImage, StyledText } from "../../../unit/package/StyledUix/main";
-import { StyledTextFieldV2 } from "../../../lib/styledTextFieldV2";
-import { Sprite } from "../../style";
-import { SimpleIconButton } from "../../components/simpleIconButton";
+} from "../../../unit/package/PrimitiveUix/main.js";
+import { SimulationModeAnimation, useAppContext } from "../../appContext.js";
+import { StyledImage, StyledText } from "../../../unit/package/StyledUix/main.js";
+import { StyledTextFieldV2 } from "../../../lib/styledTextFieldV2/index.js";
+import { Sprite } from "../../style.js";
+import { SimpleIconButton } from "../../components/simpleIconButton/index.js";
 
 export const MainUiAnimation = (props: {
   simulationState: SimulationModeAnimation;

@@ -1,6 +1,6 @@
-import { useAppContext } from "../appContext";
-import { Animation } from "./animation";
-import { SetMeteor } from "./setMeteor";
+import { useAppContext } from "../appContext.js";
+import { Animation } from "./animation/index.js";
+import { SetMeteor } from "./setMeteor/index.js";
 
 export const Simulation = () => {
   const { appState } = useAppContext();

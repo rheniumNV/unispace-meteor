@@ -1,29 +1,29 @@
-import { Slot } from "../../../unit/package/Primitive/main";
-import { MeteorSetterV2 } from "../../../lib/meteorSetterV2";
-import { useAppContext, type SimulationModeSetMeteor } from "../../appContext";
+import { Slot } from "../../../unit/package/Primitive/main.js";
+import { MeteorSetterV2 } from "../../../lib/meteorSetterV2/index.js";
+import { useAppContext, type SimulationModeSetMeteor } from "../../appContext.js";
 import { useCallback, useEffect, useMemo } from "react";
-import { FunctionEnv } from "@unispace-meteor/miragex/dist/common/interactionEvent";
+import { FunctionEnv } from "@mirage-x/core";
 import {
   Earth,
   Line,
   MeteorEditor,
   MeteorVisual,
-} from "../../../unit/package/Meteor/main";
+} from "../../../unit/package/Meteor/main.js";
 import {
   simulateMeteorImpact,
   SimulationInput,
   SimulationResult,
-} from "@unispace-meteor/simulator/dist/main";
-import { R } from "@mobily/ts-belt";
+} from "@unispace-meteor/simulator";
 import {
   SIMULATION_SCALE,
   SIMULATION_POWER_SCALE,
   SIMULATION_DAY_TIME_STEP,
   METEOR_VISUAL_SCALE,
-} from "../../constant";
-import { MeteorSelector } from "./meteorSelector";
-import { rotateQuatY } from "@unispace-meteor/common/dist/quaternion";
-import { DamageView } from "../../components/damageView";
+} from "../../constant.js";
+import { MeteorSelector } from "./meteorSelector.js";
+import { rotateQuatY } from "@unispace-meteor/common/dist/quaternion/index.js";
+import { DamageView } from "../../components/damageView/index.js";
+import { R } from "../../../../lib/tsBelt/index.js";
 
 const simulateMeteorImpactAsync = async (
   input: SimulationInput,

@@ -1,16 +1,15 @@
 import { useCallback, useMemo } from "react";
 
-import { FunctionEnv } from "@unispace-meteor/miragex/dist/common/interactionEvent";
-import { type Unit } from "@unispace-meteor/miragex/dist/common/unitChangeEvent";
-import { generateMain } from "@unispace-meteor/miragex/dist/unit/main";
+import { FunctionEnv } from "@mirage-x/core";
+import { generateMain } from "@mirage-x/server";
 import {
   StyledColorVariable,
   StyledFontVariable,
   StyledMaterialVariable,
   StyledSpriteVariable,
-} from "../../../../lib/styledUnit";
+} from "../../../../lib/styledUnit/index.js";
 
-import { unitConfig } from "./detail";
+import { unitConfig } from "./detail.js";
 
 const Unit = generateMain(unitConfig);
 

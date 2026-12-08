@@ -1,10 +1,10 @@
-import { Canvas, VerticalLayout } from "../../unit/package/PrimitiveUix/main";
-import { StyledImage } from "../../unit/package/StyledUix/main";
-import { useAppContext } from "../appContext";
-import { Color, Material, Sprite } from "../style";
-import { MainUiAnimation } from "./animation";
-import { ManageSimulationData } from "./manageSimulationData";
-import { MainUiSetMeteor } from "./setMeteor";
+import { Canvas, VerticalLayout } from "../../unit/package/PrimitiveUix/main.js";
+import { StyledImage } from "../../unit/package/StyledUix/main.js";
+import { useAppContext } from "../appContext.js";
+import { Color, Material, Sprite } from "../style.js";
+import { MainUiAnimation } from "./animation/index.js";
+import { ManageSimulationData } from "./manageSimulationData/index.js";
+import { MainUiSetMeteor } from "./setMeteor/index.js";
 
 const SwitchMainUiContent = () => {
   const { appState } = useAppContext();

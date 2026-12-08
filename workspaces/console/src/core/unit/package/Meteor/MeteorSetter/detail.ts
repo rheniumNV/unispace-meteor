@@ -1,4 +1,4 @@
-import { FunctionEnv } from "@unispace-meteor/miragex/dist/common/interactionEvent";
+import { FunctionEnv } from "@mirage-x/core";
 import {
   DetailBase,
   UnitProp,
@@ -6,7 +6,7 @@ import {
   getMainProps,
   getMirrorProps,
   getWebProps,
-} from "@unispace-meteor/miragex/dist/unit/common";
+} from "@mirage-x/core";
 
 const detail = {
   code: "Meteor/MeteorSetter",

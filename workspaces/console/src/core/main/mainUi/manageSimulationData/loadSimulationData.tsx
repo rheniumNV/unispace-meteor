@@ -3,11 +3,11 @@ import {
   HorizontalLayout,
   LayoutElement,
   VerticalLayout,
-} from "../../../unit/package/PrimitiveUix/main";
-import { useAppContext } from "../../appContext";
-import { SimpleButton } from "../../components/simpleButton";
-import { SimulationData } from "../../localSimulationData";
-import { Color } from "../../style";
+} from "../../../unit/package/PrimitiveUix/main.js";
+import { useAppContext } from "../../appContext.js";
+import { SimpleButton } from "../../components/simpleButton/index.js";
+import { SimulationData } from "../../localSimulationData.js";
+import { Color } from "../../style.js";
 
 const LocalSimulationData = (props: {
   simulationData: SimulationData;

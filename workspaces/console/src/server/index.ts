@@ -1,17 +1,18 @@
-import fs from "fs";
-import http from "http";
-import path from "path";
+import fs from "node:fs";
+import http from "node:http";
+import path from "node:path";
 
+import {
+  Logger,
+  MirageXServer,
+  type MirageXServerConfig,
+} from "@mirage-x/server";
 import express from "express";
 import { WebSocketServer } from "ws";
 
-import {
-  MirageXServer,
-  MirageXServerConfig,
-} from "@unispace-meteor/miragex/dist/server";
-import { App } from "../core/main";
+import { App } from "../core/main/index.js";
 
-import { config } from "./config";
+import { config } from "./config.js";
 
 type RequestHandler = (
   req: express.Request,
@@ -54,8 +55,8 @@ const mirageXConfig: MirageXServerConfig = {
   },
   main: {
     appCode: config.appCode,
-    outputPath: path.resolve(__dirname, "../res/output.brson"),
-    versionPath: path.resolve(__dirname, "../res/version.json"),
+    outputPath: path.resolve(import.meta.dirname, "../mirror/output.brson"),
+    versionPath: path.resolve(import.meta.dirname, "../mirror/version.json"),
   },
   auth: {
     url: config.auth.url,
@@ -66,7 +67,12 @@ const mirageXConfig: MirageXServerConfig = {
   },
 };
 
-const mirageX = new MirageXServer(App, mirageXConfig);
+const logger = new Logger({
+  contextName: config.appCode,
+  logLevel: config.logLevel,
+});
+
+const mirageX = new MirageXServer(App, logger, mirageXConfig);
 mirageX.route(app, wss);
 
 if (process.env.NODE_ENV !== "production") {
@@ -130,7 +136,7 @@ if (config.dev.performanceTest) {
       )}, ${JSON.stringify(mirageX.info())} `,
     );
     fs.writeFileSync(
-      path.resolve(__dirname, "../../events.json"),
+      path.resolve(import.meta.dirname, "../../events.json"),
       JSON.stringify(events),
     );
   }, 2000);

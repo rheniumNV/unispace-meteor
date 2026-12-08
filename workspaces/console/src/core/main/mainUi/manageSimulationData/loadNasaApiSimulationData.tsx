@@ -1,5 +1,5 @@
-import { VerticalLayout } from "../../../unit/package/PrimitiveUix/main";
-import { SimpleButton } from "../../components/simpleButton";
+import { VerticalLayout } from "../../../unit/package/PrimitiveUix/main.js";
+import { SimpleButton } from "../../components/simpleButton/index.js";
 
 export const LoadNasaApiSimulationData = () => {
   return (

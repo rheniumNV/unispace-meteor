@@ -1,11 +1,11 @@
 import { useMemo } from "react";
 import { SimulationResult } from "@unispace-meteor/simulator";
-import { SIMULATION_SCALE } from "../../constant";
+import { SIMULATION_SCALE } from "../../constant.js";
 import {
   DamagePrediction,
   GroundZeroEffect,
-} from "../../../unit/package/Meteor/main";
-import { Slot } from "../../../unit/package/Primitive/main";
+} from "../../../unit/package/Meteor/main.js";
+import { Slot } from "../../../unit/package/Primitive/main.js";
 
 export const DamageView = (props: { result: SimulationResult }) => {
   const grandZeroEffectProps = useMemo(() => {
